@@ -6,9 +6,13 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "upload": "ts-node scripts/uploadData.ts"
   },
+  
   "dependencies": {
+    "@azure-rest/ai-vision-image-analysis": "1.0.0-beta.3",
+    "@azure/core-auth": "^1.10.1",
     "next": "16.0.6",
     "react": "19.2.0",
     "react-dom": "19.2.0"

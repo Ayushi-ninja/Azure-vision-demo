@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1",
+    "title": "Software Engineering",
+    "category": "career",
+    "description": "A career path focused on building applications, systems, and scalable software.",
+    "content": "Skills required: JavaScript, React, Node.js, DSA, DevOps."
+  },
+  {
+    "id": "2",
+    "title": "Data Science",
+    "category": "career",
+    "description": "Data analysis, ML, statistics, and AI development.",
+    "content": "Skills: Python, Pandas, NumPy, SQL, TensorFlow."
+  },
+  {
+    "id": "3",
+    "title": "Frontend Developer Roadmap",
+    "category": "roadmap",
+    "description": "Roadmap for beginners to become frontend developers.",
+    "content": "HTML, CSS, JavaScript, React, Tailwind."
+  },
+  {
+    "id": "4",
+    "title": "Backend Developer Roadmap",
+    "category": "roadmap",
+    "description": "Backend developer skills and technologies.",
+    "content": "Node.js, Express, Databases, Authentication, Redis."
+  },
+  {
+    "id": "5",
+    "title": "Mentor: Rohit Sharma (Software Engineer)",
+    "category": "mentor",
+    "description": "Mentor with 5 years experience in fullstack development.",
+    "content": "Specializes in MERN, System Design, Interview prep."
+  }
+]
